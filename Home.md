@@ -28,7 +28,12 @@ Unity, Python, C#, OpenCV, Google MediaPipe
 <img src="https://user-images.githubusercontent.com/73777995/171363331-46a5f812-0a08-4b77-b83e-5fd4db8f7ed3.png" width="300"> 
  
 <br/>
-*  Set the initial posture by maintaining the correct posture through the webcam output image.
+*  Set the initial posture by maintaining the correct posture through the webcam output
 <img src="https://user-images.githubusercontent.com/73777995/171366636-6e3b2d45-6ced-4b3c-b32c-87f8a61ac0ba.png" width="500">
+
+### 3. Start
+*  The first two pages are a guide for setting up your initial posture.
+
+
 
 
