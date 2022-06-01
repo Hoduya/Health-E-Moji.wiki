@@ -32,8 +32,15 @@ Unity, Python, C#, OpenCV, Google MediaPipe
 <img src="https://user-images.githubusercontent.com/73777995/171366636-6e3b2d45-6ced-4b3c-b32c-87f8a61ac0ba.png" width="500">
 
 ### 3. Start
-*  The first two pages are a guide for setting up your initial posture.
+*  When the user is in the forward head posture, a red screen and a beep sound will warn you.
+*  Blinks are also detected and counted. 
+*  The count is reset every 1 minute, and when it blinks below a certain amount, the face of the emoji changes to a crying face.
 
+![Healthy-E-Moji_2022-06-01_18-10-59_AdobeCreativeCloudExpress](https://user-images.githubusercontent.com/73777995/171371167-e4cd1451-67a9-4553-84b6-2ff6f5c81a6a.gif)
+![Healthy-E-Moji_2022-06-01_18-10-59_AdobeCreativeCloudExpress (1)](https://user-images.githubusercontent.com/73777995/171372146-9d408d2a-a224-452e-a519-860374cc6d74.gif)
 
+*  Always on top of the screen by Control + Spacebar key. (Useful for use while working!)
+*  You can go back to Home with the x button.
 
+<img src="https://user-images.githubusercontent.com/73777995/171372426-ca1d32ff-3d2c-4a6d-b281-615a18ac728c.png" width="300">
 
